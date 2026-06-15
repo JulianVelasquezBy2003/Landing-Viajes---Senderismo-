@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viajes — Descubre el Mundo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo">VIAJES</a>
+    <ul class="nav__links">
+      <li><a href="#destinos">Destinos</a></li>
+      <li><a href="#experiencias">Experiencias</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+    </ul>
+    <a href="#contacto" class="nav__cta">Planifica tu viaje</a>
+    <button class="nav__burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#destinos" onclick="closeMobile()">Destinos</a></li>
+      <li><a href="#experiencias" onclick="closeMobile()">Experiencias</a></li>
+      <li><a href="#nosotros" onclick="closeMobile()">Nosotros</a></li>
+      <li><a href="#contacto" onclick="closeMobile()">Planifica tu viaje</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="./images/fotos/Paisaje anime.jpg" alt="" class="hero__bg-img" loading="eager" fetchpriority="high">
+      <div class="hero__overlay"></div>
+      <div class="hero__gradient"></div>
+    </div>
+    <div class="hero__content">
+      <span class="hero__eyebrow">Agencia de viajes premium</span>
+      <h1 class="hero__title">
+        El mundo<br>
+        <em>te espera.</em>
+      </h1>
+      <p class="hero__subtitle">Diseñamos experiencias de viaje únicas e irrepetibles para quienes buscan algo más que un destino.</p>
+      <div class="hero__actions">
+        <a href="#destinos" class="btn btn--primary">Explorar destinos</a>
+        <a href="#experiencias" class="btn btn--ghost">Ver experiencias</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Descubrir</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+    <!-- Ticker de destinos -->
+    <div class="ticker">
+      <div class="ticker__track">
+        <span>Machu Picchu</span><span class="ticker__dot">•</span>
+        <span>Santorini</span><span class="ticker__dot">•</span>
+        <span>Tokio</span><span class="ticker__dot">•</span>
+        <span>Safari Kenia</span><span class="ticker__dot">•</span>
+        <span>Islandia</span><span class="ticker__dot">•</span>
+        <span>Maldivas</span><span class="ticker__dot">•</span>
+        <span>Patagonia</span><span class="ticker__dot">•</span>
+        <span>Marrakech</span><span class="ticker__dot">•</span>
+        <span>Nueva Zelanda</span><span class="ticker__dot">•</span>
+        <span>Machu Picchu</span><span class="ticker__dot">•</span>
+        <span>Santorini</span><span class="ticker__dot">•</span>
+        <span>Tokio</span><span class="ticker__dot">•</span>
+        <span>Safari Kenia</span><span class="ticker__dot">•</span>
+        <span>Islandia</span><span class="ticker__dot">•</span>
+        <span>Maldivas</span><span class="ticker__dot">•</span>
+        <span>Patagonia</span><span class="ticker__dot">•</span>
+        <span>Marrakech</span><span class="ticker__dot">•</span>
+        <span>Nueva Zelanda</span><span class="ticker__dot">•</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stats__grid">
+      <div class="stats__item">
+        <span class="stats__number">12+</span>
+        <span class="stats__label">Años de experiencia</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number">80</span>
+        <span class="stats__label">Destinos activos</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number">4.9</span>
+        <span class="stats__label">Valoración media</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number">6K+</span>
+        <span class="stats__label">Viajeros satisfechos</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINOS -->
+  <section class="destinos" id="destinos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Destinos destacados</span>
+        <h2 class="section-title">Lugares que<br><em>cambian vidas</em></h2>
+      </div>
+      <div class="destinos__grid">
+
+        <article class="card card--large">
+          <div class="card__img" style="background: linear-gradient(135deg, #1a3a4a 0%, #2d6a8a 50%, #0D1B2A 100%);">
+            <div class="card__img-placeholder">
+              <svg viewBox="0 0 80 60" fill="none"><path d="M0 45 Q20 20 40 30 Q60 40 80 15 L80 60 L0 60Z" fill="rgba(255,255,255,0.1)"/><circle cx="65" cy="12" r="8" fill="rgba(232,213,176,0.3)"/></svg>
+            </div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">América del Sur</span>
+            <h3 class="card__title">Machu Picchu, Perú</h3>
+            <p class="card__desc">La ciudadela inca más majestuosa del mundo, envuelta entre nubes y montañas sagradas.</p>
+            <div class="card__footer">
+              <span class="card__price">Desde <strong>$1,890</strong></span>
+              <a href="#contacto" class="card__link">Ver itinerario →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img" style="background: linear-gradient(135deg, #1c3557 0%, #3a7bd5 100%);">
+            <div class="card__img-placeholder">
+              <svg viewBox="0 0 80 60" fill="none"><rect x="10" y="20" width="15" height="25" rx="2" fill="rgba(255,255,255,0.2)"/><rect x="30" y="15" width="15" height="30" rx="2" fill="rgba(255,255,255,0.15)"/><circle cx="60" cy="25" r="10" fill="rgba(232,213,176,0.25)"/><path d="M0 50 L80 50" stroke="rgba(255,255,255,0.15)" stroke-width="2"/></svg>
+            </div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Europa</span>
+            <h3 class="card__title">Santorini, Grecia</h3>
+            <p class="card__desc">Cúpulas azules y atardeceres infinitos sobre el Mar Egeo.</p>
+            <div class="card__footer">
+              <span class="card__price">Desde <strong>$2,340</strong></span>
+              <a href="#contacto" class="card__link">Ver itinerario →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img" style="background: linear-gradient(135deg, #0a1628 0%, #1a3a5c 50%, #2d5986 100%);">
+            <div class="card__img-placeholder">
+              <svg viewBox="0 0 80 60" fill="none"><path d="M10 40 Q25 10 40 20 Q55 30 70 5" stroke="rgba(232,213,176,0.4)" stroke-width="2" fill="none"/><circle cx="40" cy="30" r="5" fill="rgba(224,92,58,0.6)"/><path d="M0 50 Q40 35 80 50 L80 60 L0 60Z" fill="rgba(255,255,255,0.05)"/></svg>
+            </div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Asia</span>
+            <h3 class="card__title">Tokio, Japón</h3>
+            <p class="card__desc">Tradición y futuro coexisten en la metrópolis más fascinante del planeta.</p>
+            <div class="card__footer">
+              <span class="card__price">Desde <strong>$2,750</strong></span>
+              <a href="#contacto" class="card__link">Ver itinerario →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img" style="background: linear-gradient(135deg, #1a3320 0%, #2d6b40 100%);">
+            <div class="card__img-placeholder">
+              <svg viewBox="0 0 80 60" fill="none"><ellipse cx="40" cy="35" rx="20" ry="10" fill="rgba(255,255,255,0.1)"/><circle cx="20" cy="28" r="4" fill="rgba(232,213,176,0.3)"/><circle cx="55" cy="25" r="6" fill="rgba(232,213,176,0.2)"/><path d="M0 55 Q40 40 80 55 L80 60 L0 60Z" fill="rgba(255,255,255,0.05)"/></svg>
+            </div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">África</span>
+            <h3 class="card__title">Safari, Kenia</h3>
+            <p class="card__desc">La Gran Migración y los Cinco Grandes en su hábitat natural.</p>
+            <div class="card__footer">
+              <span class="card__price">Desde <strong>$3,100</strong></span>
+              <a href="#contacto" class="card__link">Ver itinerario →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="destinos__cta">
+        <a href="#contacto" class="btn btn--primary">Ver todos los destinos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIAS -->
+  <section class="experiencias" id="experiencias">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <span class="section-eyebrow">Lo que ofrecemos</span>
+        <h2 class="section-title">Experiencias<br><em>diseñadas para ti</em></h2>
+      </div>
+      <div class="exp__grid">
+        <div class="exp__item">
+          <div class="exp__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2"/><path d="M24 12 L24 24 L32 28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Itinerarios personalizados</h3>
+          <p>Cada viaje es único. Diseñamos rutas a medida según tus intereses, ritmo y presupuesto.</p>
+        </div>
+        <div class="exp__item">
+          <div class="exp__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6 L30 18 L44 20 L34 30 L36 44 L24 38 L12 44 L14 30 L4 20 L18 18Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Hoteles boutique</h3>
+          <p>Seleccionamos alojamientos con carácter: desde riads marroquíes hasta lodges de safari.</p>
+        </div>
+        <div class="exp__item">
+          <div class="exp__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 24 Q24 8 40 24 Q24 40 8 24Z" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="24" r="5" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Guías locales expertos</h3>
+          <p>Conectamos con comunidades reales. Nuestros guías son nativos que abren puertas invisibles.</p>
+        </div>
+        <div class="exp__item">
+          <div class="exp__icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="16" width="32" height="24" rx="3" stroke="currentColor" stroke-width="2"/><path d="M16 16 L16 12 Q16 8 24 8 Q32 8 32 12 L32 16" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Soporte 24/7</h3>
+          <p>Desde que sales hasta que regresas, estamos contigo en cada paso del camino.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIO -->
+  <section class="testimonio">
+    <div class="container">
+      <blockquote class="quote">
+        <p>"Nunca imaginé que un viaje podría cambiar tanto mi perspectiva. El equipo de Viajes diseñó cada detalle con una precisión y un cuidado que superó todas mis expectativas."</p>
+        <footer>
+          <span class="quote__name">Carolina Méndez</span>
+          <span class="quote__trip">Safari en Kenia, 2024</span>
+        </footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="nosotros" id="nosotros">
+    <div class="container nosotros__inner">
+      <div class="nosotros__text">
+        <span class="section-eyebrow">Quiénes somos</span>
+        <h2 class="section-title">Viajamos antes<br><em>de llevarte</em></h2>
+        <p>Somos un equipo de viajeros profesionales. Cada destino que ofrecemos ha sido recorrido, vivido y curado por nosotros. No vendemos paquetes genéricos: construimos recuerdos.</p>
+        <p>Con más de doce años en el sector, entendemos que el lujo real es el tiempo bien invertido y las experiencias que no se olvidan.</p>
+        <a href="#contacto" class="btn btn--primary">Conócenos →</a>
+      </div>
+      <div class="nosotros__visual">
+        <div class="visual__card visual__card--back">
+          <div class="visual__img" style="background: linear-gradient(135deg, #1a3a4a, #2d6a8a);">
+            <svg viewBox="0 0 120 90" fill="none" style="width:100%;height:100%;"><path d="M0 70 Q30 30 60 50 Q90 70 120 20 L120 90 L0 90Z" fill="rgba(232,213,176,0.12)"/><circle cx="95" cy="18" r="12" fill="rgba(224,92,58,0.2)"/></svg>
+          </div>
+        </div>
+        <div class="visual__card visual__card--front">
+          <div class="visual__img" style="background: linear-gradient(135deg, #E05C3A, #c0402a);">
+            <svg viewBox="0 0 120 90" fill="none" style="width:100%;height:100%;"><path d="M10 80 Q40 50 80 60 Q100 65 120 40 L120 90 L10 90Z" fill="rgba(255,255,255,0.1)"/><circle cx="30" cy="30" r="15" fill="rgba(255,255,255,0.1)"/></svg>
+          </div>
+          <div class="visual__stat">
+            <span class="visual__num">6K+</span>
+            <span class="visual__label">Viajeros felices</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Empieza tu aventura</span>
+        <h2 class="section-title">¿A dónde quieres<br><em>ir primero?</em></h2>
+      </div>
+      <div class="form-card">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" placeholder="Tu nombre completo">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="tu@email.com">
+          </div>
+          <div class="form-group">
+            <label for="destino">Destino soñado</label>
+            <input type="text" id="destino" placeholder="¿Adónde quieres ir?">
+          </div>
+          <div class="form-group">
+            <label for="fecha">¿Cuándo viajas?</label>
+            <input type="text" id="fecha" placeholder="Mes y año aproximado">
+          </div>
+          <div class="form-group form-group--full">
+            <label for="mensaje">Cuéntanos más</label>
+            <textarea id="mensaje" rows="4" placeholder="¿Qué tipo de experiencia buscas? ¿Viajes solo, en pareja, en familia?"></textarea>
+          </div>
+        </div>
+        <button type="button" class="btn btn--primary btn--full" onclick="submitForm()">Enviar consulta gratuita</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo">VIAJES</span>
+        <p>Experiencias de viaje premium diseñadas para quienes buscan lo extraordinario.</p>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Destinos</h4>
+          <ul>
+            <li><a href="#">Europa</a></li>
+            <li><a href="#">Asia</a></li>
+            <li><a href="#">América</a></li>
+            <li><a href="#">África</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Compañía</h4>
+          <ul>
+            <li><a href="#">Nosotros</a></li>
+            <li><a href="#">Blog de viajes</a></li>
+            <li><a href="#">Testimonios</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Viajes. Hecho con pasión por el mundo.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
