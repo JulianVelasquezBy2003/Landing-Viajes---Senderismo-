@@ -253,7 +253,6 @@ ul { list-style: none; }
   overflow: hidden;
 }
 
-/* La imagen como fondo real — siempre funciona independiente de la ruta CSS */
 .hero__bg-img {
   position: absolute;
   inset: 0;
@@ -273,7 +272,6 @@ ul { list-style: none; }
 .hero__overlay {
   position: absolute;
   inset: 0;
-  /* Oscurecer para que el texto sea legible — ajusta la opacidad a tu gusto */
   background: linear-gradient(
     to bottom,
     rgba(10, 15, 25, 0.55) 0%,
